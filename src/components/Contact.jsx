@@ -116,7 +116,7 @@ const Contact = () => {
                   },
                   {
                     social: "LinkedIn",
-                    link: "https://www.linkedin.com/in/adnan-khn/",
+                    link: "https://www.linkedin.com/in/addy-khn-dev7",
                   },
                 ].map(({ social, link }) => (
                   <a
