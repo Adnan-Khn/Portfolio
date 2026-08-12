@@ -13,7 +13,7 @@ const projects = [
     description:
       "A modern e-commerce frontend focused on clean product discovery, responsive layouts and a smooth shopping experience.",
     technologies: ["React", "Tailwind CSS", "React Query"],
-    image: "../../public/SkyMart.png",
+    image: "/SkyMart.png",
     link: "https://adnan-khn.github.io/SkyMart/",
   },
   {
@@ -23,7 +23,7 @@ const projects = [
     description:
       "A modern productivity experience built with solely JavaScript featuring API-driven content and a responsive editorial interface.",
     technologies: ["JavaScript, CSS, Weather API"],
-    image: "../../public/PD.png",
+    image: "/PD.png",
     link: "https://productivity-dashboard-77wjc3lcw-adnan-khns-projects.vercel.app/",
   },
 ];
